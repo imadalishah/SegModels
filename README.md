@@ -1,7 +1,6 @@
 # SegModels
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 ![Release](https://img.shields.io/badge/version-0.1.0--alpha-blue)
-![Visitors](https://komarev.com/ghpvc/?username=imadalishah-SegModels&label=Views&color=blue)
 
 ![Python Version](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.9+-ee4c2c?logo=pytorch&logoColor=white)
@@ -134,7 +133,8 @@ README.md
 
 Contributions are welcome! If you'd like to add support for a new Hugging Face architecture, optimize the wrapper layer, or fix an edge-case bug, please open an issue or submit a Pull Request.
 
-## License & Citations
+## License
+![Visitors](https://komarev.com/ghpvc/?username=imadalishah-SegModels&label=Views&color=blue)
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
